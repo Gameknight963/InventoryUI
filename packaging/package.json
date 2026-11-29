@@ -1,0 +1,23 @@
+{
+  "name": "InventoryUI",
+  "namespace": "gameknight963",
+  "community": "miside-zero",
+  "website": "https://github.com/Gameknight963/InventoryUI",
+  "description": "InventoryUI provides a UI for InventoryFramework",
+  "projects": [
+    "InventoryUI.csproj"
+  ],
+  "versionSource": "Core.cs",
+  "versionPattern": "MelonInfo\\([^,]+,\\s*\"[^\"]+\",\\s*\"(\\d+\\.\\d+\\.\\d+)\"",
+  "readme": "packaging/README.md",
+  "dependencies": [
+    "LavaGang-MelonLoader-0.7.3",
+    "gameknight963-InventoryFramework-2.0.0"
+  ],
+  "files": [
+    {
+      "source": "bin/Release/net472/InventoryUI.dll",
+      "destination": "Mods/InventoryUI.dll"
+    }
+  ]
+}
