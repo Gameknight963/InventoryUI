@@ -2,7 +2,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-[assembly: MelonInfo(typeof(InventoryUI.Core), "InventoryUI", "2.0.0", "gameknight963")]
+[assembly: MelonInfo(typeof(InventoryUI.Core), "InventoryUI", "2.0.1", "gameknight963")]
 
 namespace InventoryUI
 {
